@@ -1,0 +1,602 @@
+# Copyright (C) 2026 Codixio
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Codixio E-Invoice for WooCommerce 1.0.2\n"
+"Report-Msgid-Bugs-To: https://github.com/codixio/wc-codixioeinvoice/issues\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T10:12:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: codixio-e-invoice\n"
+
+#. Plugin Name of the plugin
+#: codixio-e-invoice.php
+msgid "Codixio E-Invoice for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: codixio-e-invoice.php
+msgid "Creates XRechnung and ZUGFeRD e-invoices from WooCommerce orders of business customers through the Codixio API."
+msgstr ""
+
+#. Author of the plugin
+#: codixio-e-invoice.php
+msgid "Codixio"
+msgstr ""
+
+#. Author URI of the plugin
+#: codixio-e-invoice.php
+msgid "https://api.codixio.com"
+msgstr ""
+
+#: includes/class-downloads.php:86
+msgid "You are not allowed to download this document."
+msgstr ""
+
+#: includes/class-downloads.php:108
+msgid "The document does not exist."
+msgstr ""
+
+#: includes/class-downloads.php:155
+#: includes/class-downloads.php:174
+#: includes/class-generator.php:325
+#: includes/class-order-box.php:51
+#: includes/class-settings-page.php:30
+msgid "E-invoice"
+msgstr ""
+
+#. translators: 1: invoice number, 2: format
+#: includes/class-downloads.php:194
+#, php-format
+msgid "E-invoice %1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: credit note number, 2: format
+#: includes/class-downloads.php:203
+#, php-format
+msgid "Credit note %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-generator.php:139
+msgid "A credit note refers to the original e-invoice, but this order has none yet. Please create the e-invoice first."
+msgstr ""
+
+#: includes/class-generator.php:149
+msgid "This refund has no items. A credit note is created only for refunds with items."
+msgstr ""
+
+#: includes/class-generator.php:180
+msgid "An e-invoice for this document is being created right now. Please reload the page in a moment."
+msgstr ""
+
+#. translators: %s: meta key
+#: includes/class-generator.php:188
+#, php-format
+msgid "The order field \"%s\" configured as invoice number source is empty."
+msgstr ""
+
+#. translators: %s: request id
+#: includes/class-generator.php:211
+#, php-format
+msgid "Request ID: %s"
+msgstr ""
+
+#. translators: %s: amount with currency
+#: includes/class-generator.php:234
+#, php-format
+msgid "Note: the invoice total differs from the order total by %s, because EN 16931 computes VAT per rate on the sum of the lines."
+msgstr ""
+
+#: includes/class-generator.php:257
+msgid "The e-invoice could not be stored. Please check that the uploads directory is writable."
+msgstr ""
+
+#. translators: %s: coupon codes
+#: includes/class-generator.php:288
+msgid "Discount"
+msgstr ""
+
+#. translators: %s: coupon codes
+#: includes/class-generator.php:288
+#, php-format
+msgid "Coupon: %s"
+msgstr ""
+
+#: includes/class-generator.php:289
+msgid "Reverse charge: the recipient is liable for VAT"
+msgstr ""
+
+#: includes/class-generator.php:315
+msgid "VAT exempt intra-Community supply"
+msgstr ""
+
+#: includes/class-generator.php:290
+msgid "Tax-exempt export delivery"
+msgstr ""
+
+#: includes/class-generator.php:325
+msgid "Credit note"
+msgstr ""
+
+#. translators: 1: document label, 2: number, 3: format, 4: request id, 5: price
+#: includes/class-generator.php:327
+#, php-format
+msgid "%1$s %2$s created (%3$s). Request ID: %4$s. Price: %5$s."
+msgstr ""
+
+#: includes/class-generator.php:338
+msgid "ZUGFeRD PDF"
+msgstr ""
+
+#: includes/class-generator.php:339
+msgid "XRechnung CII"
+msgstr ""
+
+#: includes/class-generator.php:340
+msgid "XRechnung UBL"
+msgstr ""
+
+#: includes/class-messages.php:30
+msgid "This order needs no e-invoice: it has neither a company name nor a VAT ID (consumer order). Nothing was sent."
+msgstr ""
+
+#: includes/class-messages.php:39
+msgid "The connection to the Codixio API is switched off or no API key is stored (WooCommerce > Settings > E-invoice). Nothing was sent."
+msgstr ""
+
+#: includes/class-messages.php:50
+msgid "Company name"
+msgstr ""
+
+#: includes/class-messages.php:51
+msgid "Street and number"
+msgstr ""
+
+#: includes/class-messages.php:52
+msgid "Postcode"
+msgstr ""
+
+#: includes/class-messages.php:53
+msgid "City"
+msgstr ""
+
+#: includes/class-messages.php:54
+msgid "Country"
+msgstr ""
+
+#: includes/class-messages.php:55
+msgid "VAT ID or tax number"
+msgstr ""
+
+#: includes/class-messages.php:56
+msgid "Contact name"
+msgstr ""
+
+#: includes/class-messages.php:57
+msgid "Contact phone"
+msgstr ""
+
+#: includes/class-messages.php:58
+msgid "Contact e-mail"
+msgstr ""
+
+#: includes/class-messages.php:59
+msgid "E-mail address for e-invoices"
+msgstr ""
+
+#: includes/class-messages.php:60
+msgid "IBAN"
+msgstr ""
+
+#. translators: %s: comma separated list of settings fields
+#: includes/class-messages.php:79
+#, php-format
+msgid "Seller data incomplete (XRechnung rules BR-DE-1 and BR-DE-2). Please fill in under WooCommerce > Settings > E-invoice: %s"
+msgstr ""
+
+#: includes/class-messages.php:81
+msgid "The billing address has no e-mail address; it is required as the electronic address of the buyer."
+msgstr ""
+
+#: includes/class-messages.php:83
+msgid "The billing address needs postcode, city and country."
+msgstr ""
+
+#. translators: %s: item name
+#: includes/class-messages.php:86
+#, php-format
+msgid "Item \"%s\" is charged without VAT to a buyer in another EU country, but the order has no VAT ID of the buyer (a tax-exempt intra-Community supply and the reverse charge need it)."
+msgstr ""
+
+#. translators: %s: item name
+#: includes/class-messages.php:101
+#, php-format
+msgid "Item \"%s\" is a tax-exempt intra-Community supply, which needs the VAT ID of the seller. Please enter it under WooCommerce > Settings > E-invoice."
+msgstr ""
+
+#. translators: %s: item name
+#: includes/class-messages.php:89
+#, php-format
+msgid "Item \"%s\" has no VAT. Please enter the exemption reason for tax-exempt sales in the settings."
+msgstr ""
+
+#. translators: %s: item name
+#: includes/class-messages.php:92
+#, php-format
+msgid "Item \"%s\" has more than one VAT rate. An e-invoice line carries exactly one rate."
+msgstr ""
+
+#. translators: %s: item name
+#: includes/class-messages.php:95
+#, php-format
+msgid "Item \"%s\" has a negative amount and cannot be invoiced as a line."
+msgstr ""
+
+#: includes/class-messages.php:98
+msgid "The document has no items that can be invoiced."
+msgstr ""
+
+#: includes/class-messages.php:113
+msgid "The Codixio API rejected the API key (401). Please check the key under WooCommerce > Settings > E-invoice."
+msgstr ""
+
+#. translators: %s: URL of the price page
+#: includes/class-messages.php:116
+#, php-format
+msgid "Not enough credit (402). Please top up your Codixio API credit: %s"
+msgstr ""
+
+#: includes/class-messages.php:118
+msgid "The Codixio API refused the call (403)."
+msgstr ""
+
+#. translators: %d: HTTP status
+#: includes/class-messages.php:121
+#, php-format
+msgid "The Codixio API rejected the invoice data (%d). Findings:"
+msgstr ""
+
+#. translators: 1: request id, 2: URL of the support forum
+#: includes/class-messages.php:141
+#, php-format
+msgid "This is an error in the plugin, not in your data. Please report it to support with the request ID %1$s: %2$s"
+msgstr ""
+
+#. translators: %s: URL of the support forum
+#: includes/class-messages.php:143
+#, php-format
+msgid "This is an error in the plugin, not in your data. Please report it to support: %s"
+msgstr ""
+
+#: includes/class-messages.php:124
+msgid "Too many requests to the Codixio API (429). Please try again in a few minutes."
+msgstr ""
+
+#. translators: %d: HTTP status
+#: includes/class-messages.php:127
+#, php-format
+msgid "The Codixio API is temporarily unavailable (%d). Please try again later."
+msgstr ""
+
+#: includes/class-messages.php:129
+msgid "The Codixio API did not answer in time (timeout). Please try again later."
+msgstr ""
+
+#. translators: %d: HTTP status, 0 without response
+#: includes/class-messages.php:132
+#, php-format
+msgid "Unexpected answer from the Codixio API (status %d). Please try again later."
+msgstr ""
+
+#. translators: %d: number of further findings
+#: includes/class-messages.php:197
+#, php-format
+msgid "… and %d further finding."
+msgid_plural "… and %d further findings."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-order-box.php:110
+msgid "Create e-invoice"
+msgstr ""
+
+#. translators: %s: refund amount
+#: includes/class-order-box.php:117
+#, php-format
+msgid "Create credit note for refund %s"
+msgstr ""
+
+#: includes/class-order-box.php:134
+msgid "You are not allowed to create e-invoices."
+msgstr ""
+
+#: includes/class-order-box.php:139
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-plugin.php:95
+msgid "Settings"
+msgstr ""
+
+#: includes/class-settings-page.php:50
+msgid "Connection to the Codixio API"
+msgstr ""
+
+#: includes/class-settings-page.php:56
+msgid "Connection"
+msgstr ""
+
+#: includes/class-settings-page.php:57
+msgid "Send order data to the Codixio API to create e-invoices"
+msgstr ""
+
+#: includes/class-settings-page.php:63
+msgid "API key"
+msgstr ""
+
+#: includes/class-settings-page.php:68
+msgid "Account"
+msgstr ""
+
+#: includes/class-settings-page.php:77
+msgid "Seller"
+msgstr ""
+
+#: includes/class-settings-page.php:80
+msgid "XRechnung requires payment instructions (rule BR-DE-1) and a seller contact (rule BR-DE-2). Fields marked with * are checked when saving."
+msgstr ""
+
+#: includes/class-settings-page.php:82
+msgid "Company name *"
+msgstr ""
+
+#: includes/class-settings-page.php:83
+msgid "Street and number *"
+msgstr ""
+
+#: includes/class-settings-page.php:84
+msgid "Address line 2"
+msgstr ""
+
+#: includes/class-settings-page.php:85
+msgid "Postcode *"
+msgstr ""
+
+#: includes/class-settings-page.php:86
+msgid "City *"
+msgstr ""
+
+#: includes/class-settings-page.php:88
+msgid "Country *"
+msgstr ""
+
+#: includes/class-settings-page.php:95
+msgid "VAT ID"
+msgstr ""
+
+#: includes/class-settings-page.php:95
+msgid "VAT ID or tax number is required."
+msgstr ""
+
+#: includes/class-settings-page.php:96
+msgid "Tax number"
+msgstr ""
+
+#: includes/class-settings-page.php:97
+msgid "Contact name *"
+msgstr ""
+
+#: includes/class-settings-page.php:98
+msgid "Contact phone *"
+msgstr ""
+
+#: includes/class-settings-page.php:99
+msgid "Contact e-mail *"
+msgstr ""
+
+#: includes/class-settings-page.php:100
+msgid "E-mail address for e-invoices *"
+msgstr ""
+
+#: includes/class-settings-page.php:100
+msgid "Electronic address of the seller (BT-34, scheme EM)."
+msgstr ""
+
+#: includes/class-settings-page.php:101
+msgid "IBAN *"
+msgstr ""
+
+#: includes/class-settings-page.php:102
+msgid "BIC"
+msgstr ""
+
+#: includes/class-settings-page.php:104
+msgid "Payment terms"
+msgstr ""
+
+#: includes/class-settings-page.php:107
+msgid "Printed as a note on the invoice, e.g. \"Payable within 14 days without deduction.\""
+msgstr ""
+
+#: includes/class-settings-page.php:111
+msgid "Days until due"
+msgstr ""
+
+#: includes/class-settings-page.php:118
+msgid "Due date of unpaid orders: issue date plus these days."
+msgstr ""
+
+#: includes/class-settings-page.php:121
+msgid "Exemption reason for tax-exempt sales"
+msgstr ""
+
+#: includes/class-settings-page.php:121
+msgid "Required only for domestic items without VAT that are not zero rated, e.g. small business exemption."
+msgstr ""
+
+#: includes/class-settings-page.php:128
+msgid "Invoices"
+msgstr ""
+
+#: includes/class-settings-page.php:133
+msgid "Format"
+msgstr ""
+
+#: includes/class-settings-page.php:137
+msgid "ZUGFeRD PDF (readable PDF with embedded XML)"
+msgstr ""
+
+#: includes/class-settings-page.php:138
+msgid "XRechnung CII (XML)"
+msgstr ""
+
+#: includes/class-settings-page.php:139
+msgid "XRechnung UBL (XML)"
+msgstr ""
+
+#: includes/class-settings-page.php:144
+msgid "Create automatically at status"
+msgstr ""
+
+#: includes/class-settings-page.php:150
+msgid "Empty: only with the button in the order. Each e-invoice is one paid API call."
+msgstr ""
+
+#: includes/class-settings-page.php:153
+msgid "Credit notes"
+msgstr ""
+
+#: includes/class-settings-page.php:154
+msgid "Create a credit note automatically for refunds with items"
+msgstr ""
+
+#: includes/class-settings-page.php:160
+msgid "E-mail attachment"
+msgstr ""
+
+#: includes/class-settings-page.php:161
+msgid "Attach the e-invoice to the e-mails \"Completed order\" and \"Customer invoice\", and the credit note to \"Refunded order\""
+msgstr ""
+
+#: includes/class-settings-page.php:166
+msgid "Order field with the buyer VAT ID"
+msgstr ""
+
+#: includes/class-settings-page.php:166
+msgid "Meta key under which your VAT ID plugin (for example Germanized, German Market or an EU VAT plugin) stores the VAT ID of the buyer. Its documentation names the key."
+msgstr ""
+
+#: includes/class-settings-page.php:167
+msgid "Buyer reference"
+msgstr ""
+
+#: includes/class-settings-page.php:167
+msgid "Between businesses the placeholder \"-\" is sufficient (German Federal Ministry of Finance, FAQ e-invoicing)."
+msgstr ""
+
+#: includes/class-settings-page.php:168
+msgid "Order field with the Leitweg-ID"
+msgstr ""
+
+#: includes/class-settings-page.php:168
+msgid "For public buyers: when this order field is filled, its value replaces the buyer reference."
+msgstr ""
+
+#: includes/class-settings-page.php:170
+msgid "Invoice number"
+msgstr ""
+
+#: includes/class-settings-page.php:174
+msgid "Own counter with prefix"
+msgstr ""
+
+#: includes/class-settings-page.php:175
+msgid "Existing order field"
+msgstr ""
+
+#: includes/class-settings-page.php:179
+msgid "Prefix"
+msgstr ""
+
+#: includes/class-settings-page.php:181
+msgid "First number"
+msgstr ""
+
+#. translators: %d: last issued number
+#: includes/class-settings-page.php:189
+#, php-format
+msgid "Used only before the first number is issued. Last issued number: %d"
+msgstr ""
+
+#: includes/class-settings-page.php:192
+msgid "Order field with the invoice number"
+msgstr ""
+
+#: includes/class-settings-page.php:192
+msgid "Only for the source \"Existing order field\"."
+msgstr ""
+
+#: includes/class-settings-page.php:193
+msgid "Prefix for credit notes"
+msgstr ""
+
+#: includes/class-settings-page.php:193
+msgid "Credit notes always use the own counter."
+msgstr ""
+
+#. translators: 1: terms URL, 2: privacy URL, 3: DPA URL, 4: pricing URL
+#: includes/class-settings-page.php:229
+#, php-format
+msgid "While the connection is switched off, the plugin sends nothing. When you create an e-invoice, the invoice data of the order (seller and buyer data, items, amounts) is sent to the Codixio API; each e-invoice costs at most 0.10 EUR from your credit. For business customers only. No legal or tax advice. Terms: %1$s, privacy: %2$s, data processing agreement: %3$s, prices: %4$s"
+msgstr ""
+
+#: includes/class-settings-page.php:253
+msgid "A key is stored. Leave empty to keep it, or enter a new key."
+msgstr ""
+
+#: includes/class-settings-page.php:254
+msgid "Create an API key in your Codixio API account; it starts with apk_."
+msgstr ""
+
+#: includes/class-settings-page.php:295
+msgid "Prices and credit"
+msgstr ""
+
+#: includes/class-settings-page.php:309
+msgid "The connection is switched off. No data is sent."
+msgstr ""
+
+#. translators: 1: available amount, 2: reserved amount, 3: currency
+#: includes/class-settings-page.php:327
+#, php-format
+msgid "Credit: %1$s available, %2$s reserved (%3$s)."
+msgstr ""
+
+#. translators: 1: used calls, 2: free calls per month
+#: includes/class-settings-page.php:336
+#, php-format
+msgid "Free quota this month: %1$s of %2$s used."
+msgstr ""
+
+#: includes/class-settings-page.php:363
+msgid "Please enter an API key, otherwise nothing is sent."
+msgstr ""
+
+#. translators: %s: list of fields
+#: includes/class-settings-page.php:390
+#, php-format
+msgid "Missing seller data for XRechnung (BR-DE-1, BR-DE-2): %s"
+msgstr ""
+
+#: includes/class-settings-page.php:393
+msgid "The IBAN is not valid (check digits)."
+msgstr ""
+
+#: includes/class-settings-page.php:396
+msgid "Please enter the order field with the invoice number."
+msgstr ""
